@@ -6,6 +6,7 @@ authors:
   - alias: sntntHb
     name: sntntHb
 repository-code: "https://github.com/sntntHb/hlth-20159-social-isolation-lean4"
+doi: "10.5281/zenodo.25467695"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-17"

@@ -1,6 +1,7 @@
 # HLTH-20159: Formal Network Epidemiology & Optimal Policy Allocation to Eradicate Social Isolation (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20159-social-isolation-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20159-social-isolation-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467695.svg)](https://doi.org/10.5281/zenodo.25467695)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the core mathematical and epidemiological policy questions in **HLTH-20159** (Suzanne Brown, E. A. Casey, Sandra E. Crewe, Melanie Gironda, Carrie Johnson, James Lubben, Michelle Munson, and Erika Sabbath, *"Policy Recommendations for Meeting the Grand Challenge to Eradicate Social Isolation"*, Grand Challenges for Social Work Initiative Policy Brief No. 5, American Academy of Social Work & Social Welfare, 2016; OpenAlex `W2779152897`).
 
@@ -40,3 +41,9 @@ python3 verify_all.py
 ## Files
 - `SocialIsolationResolution.lean`: Standalone zero-import Lean 4.36.0 formalization (`HLTH20159` namespace).
 - `verify_all.py`: Independent randomized and exact-rational verification suite.
+
+## Citation
+
+- **Version DOI (v1.0.1):** [10.5281/zenodo.25467695](https://doi.org/10.5281/zenodo.25467695)
+- **Concept DOI (all versions):** [10.5281/zenodo.25467694](https://doi.org/10.5281/zenodo.25467694)
+- **Zenodo Record:** https://zenodo.org/records/25467695
