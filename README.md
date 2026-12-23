@@ -1,4 +1,4 @@
-# HLTH-20159: Formal Network Epidemiology & Optimal Policy Allocation to Eradicate Social Isolation (Lean 4)
+# HLTH-20159: Lean 4 Mathematical Model Formalization for HLTH-20159: hlth-20159-social-isolation-lean4
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20159-social-isolation-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20159-social-isolation-lean4/actions/workflows/verify-lean4.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467695.svg)](https://doi.org/10.5281/zenodo.25467695)
@@ -47,3 +47,7 @@ python3 verify_all.py
 - **Version DOI (v1.0.1):** [10.5281/zenodo.25467695](https://doi.org/10.5281/zenodo.25467695)
 - **Concept DOI (all versions):** [10.5281/zenodo.25467694](https://doi.org/10.5281/zenodo.25467694)
 - **Zenodo Record:** https://zenodo.org/records/25467695
+
+## Scope & Limitations
+
+This repository provides a standalone Lean 4 (`v4.36.0`, `Init`-only) formalization of a theoretical mathematical model inspired by the cited literature. The machine-checked proofs establish properties of the formal mathematical model itself and **do not claim to resolve the underlying empirical, clinical, epidemiological, or public-health policy open problems** discussed in the referenced work.

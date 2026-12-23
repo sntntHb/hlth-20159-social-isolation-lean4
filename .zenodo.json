@@ -1,0 +1,19 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20159: hlth-20159-social-isolation-lean4",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20159</strong> (Suzanne Brown, E. A. Casey, Sandra E. Crewe, Melanie Gironda, Carrie Johnson, James Lubben, Michelle Munson, and Erika Sabbath, <em>Policy Recommendations for Meeting the Grand Challenge to Eradicate Social Isolation</em>, Grand Challenges for Social Work Initiative Policy Brief No. 5, American Academy of Social Work &amp; Social Welfare, 2016; OpenAlex W2779152897). It formalizes idealized mathematical structures related to <strong>hlth-20159-social-isolation-lean4</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 3 main theorems are proved: (1) <code>isolation_paf_strictly_monotone_prev</code> (isolation paf strictly monotone prev) establishes <code>0 &lt; levinPAF p1 rr ∧ levinPAF p1 rr &lt; levinPAF p2 rr ∧ levinPAF p2 rr &lt; 1</code>; (2) <code>isolation_paf_halving_nonlinear</code> (isolation paf halving nonlinear) establishes <code>levinPAF p rr / (1 + 1) &lt; levinPAF (p / (1 + 1)) rr</code>; (3) <code>isolation_smoking_paf_witness</code> (isolation smoking paf witness) establishes <code>levinPAF (mkQ 1 4) (mkQ 29 20) = mkQ 9 89 ∧ levinPAF (mkQ 3 20) (mkQ 7 4) = mkQ 9 89</code>.</p><p>All proofs are machine-checked in <code>SocialIsolationResolution.lean</code> (1,596 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20159-social-isolation-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "social",
+    "isolation"
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
